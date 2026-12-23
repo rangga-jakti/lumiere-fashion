@@ -1,24 +1,55 @@
-﻿# Lumiere - Fashion Muslim Modern
-A modern and elegant Muslim fashion landing page built with Next.js and Tailwind CSS.
-## Live Demo
-https://lumiere-fashion-eta.vercel.app
-## Features
-- Hero section with parallax effect
-- Product collection with category filter
-- About section with scroll reveal animations
-- Customer testimonials carousel
-- Contact form with WhatsApp integration
-- Fully responsive mobile-first design
+# Lumiere - Fashion Muslim Modern
+
+Landing page fashion muslim modern dengan Next.js App Router dan Tailwind CSS.
+Halaman tunggal berisi hero, koleksi produk dengan filter kategori, tentang,
+testimoni, kontak WhatsApp, dan footer.
+
+Live demo: https://lumiere-fashion-eta.vercel.app
+
+## Fitur
+
+- Hero section dengan animasi CSS
+- Koleksi 8 produk dengan filter kategori (Gamis, Hijab, Tunik, Celana, Outer)
+- Data produk terpusat di `lib/products.js`
+- Testimoni pelanggan
+- Form kontak yang membuka WhatsApp
+- Responsif, mobile-first
+
 ## Tech Stack
+
 - Next.js 14 (App Router)
-- Tailwind CSS
-- Pure CSS animations
-## Getting Started
-`ash
+- React 18
+- Tailwind CSS 3
+
+## Menjalankan
+
+```bash
 npm install
 npm run dev
-`
-## Reusable Template
-Easily adaptable for any fashion or retail business by changing colors, content, and images.
+```
+
+Buka http://localhost:3000.
+
+## Tes dan Build
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+Tes memakai `node:test` bawaan Node.js dan memeriksa data produk, filter
+kategori, dan format harga di `lib/products.js`. CI di
+`.github/workflows/ci.yml` menjalankan tes, lint, dan build pada setiap push
+dan pull request.
+
+## Struktur
+
+- `app/` - layout dan halaman utama
+- `components/` - Navbar, Hero, Collection, About, Testimonials, Contact, Footer
+- `lib/products.js` - data produk, kategori, format harga, dan filter
+- `tests/` - tes data produk
+
 ## License
-MIT - free to use for personal and commercial projects.
+
+MIT. Lihat file [LICENSE](LICENSE).
